@@ -237,7 +237,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 **Aditya** — 2nd Year, Electrical and Electronics Engineering
 
-Built as an engineering project combining RE course numericals with modern full-stack development.
+Built as an engineering project combining RE course numericals with modern full-stack development.hi
 
 ---
 
